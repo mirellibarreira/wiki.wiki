@@ -23,10 +23,10 @@ Para facilitar a execução dos testes estáticos, estes podem ser automatizados
 Verificar na wiki o manual de uso da Ferramenta.
 
 -----
-# Entendendo o funcionamento de um Plano de Testes
+## Entendendo o funcionamento de um Plano de Testes
  > O Plano de testes contém o planejamento e estrutura necessária para uma boa execução de testes de sistema. Subdivide-se em Suíte de Testes > Casos de testes.
 
-## Descrição de campos utilizados no Plano de Testes:
+### Descrição de campos utilizados no Plano de Testes:
 
 - **Dados obrigatórios**  
 
@@ -82,9 +82,9 @@ Descrever parâmetros usados nos testes, observações sobre o caso testado. As 
 **Arquivo em Excel para testes manuais fora do DevOps** --> [PlanodeTeste (1).xlsx](https://dev.azure.com/tpclogistica/11916608-052d-4eea-b8c2-f4dfc490bd0f/_apis/git/repositories/ab0fb985-79a6-4e2c-98b5-e3ff0cbd5c6e/Items?path=/.attachments/PlanodeTeste%20(1)-310bcffa-6602-4ba0-ae98-5444f3b52aa6.xlsx&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster)
 ---
 
-# Criando um Plano de Testes
+## Criando um Plano de Testes
 
-# Introdução
+### Introdução
 ---
 
 
@@ -106,7 +106,7 @@ Descrever parâmetros usados nos testes, observações sobre o caso testado. As 
 
 ---
 
-## Criando um novo Plano de Testes
+### Criando um novo Plano de Testes
 
 **Passo 01**
 
@@ -133,8 +133,8 @@ Depois de criar um novo Plano de Teste, _desde que não seja cópia de um outro_
 ![image.png](3)
 ![image.png](/4)
 
-# Criando uma Suíte de Testes
-# Agora que você criou o plano de testes, vamos criar a suíte. 
+## Criando uma Suíte de Testes
+### Agora que você criou o plano de testes, vamos criar a suíte. 
 ---
 
 Como foi explicado no tutorial anterior, a suíte de testes corresponde a conjuntos de cenários de testes, ou agrupamento de funcionalidade dentro de um único plano de teste que permite um gerenciamento mais fácil e monitoramento desses conjuntos de casos de teste.
@@ -148,7 +148,7 @@ Um sistema que tem um grupo de funcionalidade Cadastro - onde se tem várias fun
 
 ---
 
-## Vamos ao Tutorial
+### Vamos ao Tutorial
 <br>
 
 **Passo 01**
@@ -180,7 +180,7 @@ Preencha com as informações que achar relevantes e salve. Agora você poderá 
 
 ![image.png](/.attachments/image-0c604829-d7bc-4133-be20-7fa948f113ee.png)
 
-## **Atenção**
+### **Atenção**
 No caso de Testes que se repetem, tendo os mesmos parâmetros, mesmas configurações, você pode importar a suíte de testes de um plano de testes existente. Mas lembrando, <span style="color:red">qualquer alteração que você faça nos parâmetros irá interferir nos testes anteriores.
 
 Para isso, basta clicar nos três pontinhos ao lado do nome do seu Plano de testes e escolher a última opção "import test suites". Preencha os campos do formulário de importação e o conjunto de testes estará disponível.
@@ -192,7 +192,7 @@ Para isso, basta clicar nos três pontinhos ao lado do nome do seu Plano de test
 <span style="color:red">Lembrando que uma vez importada, essa Suíte de Testes não deverá ser alterada, pois **qualquer alteração que você faça irá interferir na Suíte e Casos de Testes anteriores**.
 
 
-# Criando Casos de Teste
+## Criando Casos de Teste
 >Esta tela permite configurar passos, ações e resultados esperados durante os testes. Inserir anexos, parâmetros e automações associadas.
 
 Ao executar o caso de teste, você terá os recursos de capturar tela, ações do usuário (log) e gravar a navegação. 
@@ -235,7 +235,7 @@ Caso queira fazer cópia de testes, para que esses possam ser modificados, cliqu
 ![image.png](/.attachments/image-761fbc39-885e-48f3-b337-96d7c6ef283f.png).
 
 
-Executando Testes
+## Executando Testes
 Criados os Casos de Testes, chegou o momento de executá-los:
 
 ---
