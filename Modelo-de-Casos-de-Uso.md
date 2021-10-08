@@ -70,7 +70,7 @@
 | Descrição | Este caso de uso tem por objetivo permitir a inclusão, alteração ou exclusão de dados ligados ao cadastro de usuários. |
 | Pré-condições | O usuário deve estar autenticado e ter perfil administrador |
 | Pós-condições | O usuário deve ser capaz de alterar, adicionar e excluir demais usuários |
-| Cenário principal |1. Manutenção do Cadastro  <br/>&nbsp;&nbsp;1.1. Em caso de “Inclusão”, o sistema habilita a edição dos dados.<br/>&nbsp;&nbsp;1.2. Em caso de “Alteração”, o sistema exibe os dados cadastrados e os habilita para edição.<br/>&nbsp;&nbsp;1.3 No caso de exclusão o sistema solicita a confirmação.<br/>Se confirmado (EXC001)<br/><br/>2. O usuário informa, no caso de “Alteração” ou “Inclusão”.<br/>&nbsp;&nbsp;2.1. nome do usuário.<br/>&nbsp;&nbsp;2.2. sobrenome<br/>&nbsp;&nbsp;2.3. e-mail<br/>&nbsp;&nbsp;2.4. CPF<br/>&nbsp;&nbsp;2.5. matrícula<br/>&nbsp;&nbsp;2.6. telefone fixo<br/>&nbsp;&nbsp;2.7. celular<br/>&nbsp;&nbsp;2.8. endereço<br/>&nbsp;&nbsp;2.9. foto<br/>&nbsp;&nbsp;2.10. tipo usuário<br/>&nbsp;&nbsp;2.11. Se administrador<br/>&nbsp;&nbsp;2.12. Se ativo ou inativo<br/>&nbsp;&nbsp;2.3. Seleção de perfis que podem ser atribuídos ao usuário.<br/><br/>3. O usuário confirma a operação realizada.<br/><br/>4. O sistema atualiza os dados cadastrais do cliente<br/>&nbsp;&nbsp;4.1. No caso de inclusão, o sistema gera automaticamente um código de identificação. |
+| Cenário principal |1. Manutenção do Cadastro  <br/>&nbsp;&nbsp;1.1. Em caso de “Inclusão”, o sistema habilita a edição dos dados.<br/>&nbsp;&nbsp;1.2. Em caso de “Alteração”, o sistema exibe os dados cadastrados e os habilita para edição.<br/>&nbsp;&nbsp;1.3 No caso de "Visualização" o sistema exibe os dados cadastrados desabilitados para edição, porém dando opção de alterações em formato de botão ao final da lista de exibição.<br/>&nbsp;&nbsp; 1.4 No caso de exclusão o sistema solicita a confirmação.<br/>Se confirmado (EXC001)<br/><br/>2. O usuário informa, no caso de “Alteração” ou “Inclusão”.<br/>&nbsp;&nbsp;2.1. nome do usuário.<br/>&nbsp;&nbsp;2.2. sobrenome<br/>&nbsp;&nbsp;2.3. e-mail<br/>&nbsp;&nbsp;2.4. CPF<br/>&nbsp;&nbsp;2.5. matrícula<br/>&nbsp;&nbsp;2.6. telefone fixo<br/>&nbsp;&nbsp;2.7. celular<br/>&nbsp;&nbsp;2.8. endereço<br/>&nbsp;&nbsp;2.9. foto<br/>&nbsp;&nbsp;2.10. tipo usuário<br/>&nbsp;&nbsp;2.11. Se administrador<br/>&nbsp;&nbsp;2.12. Se ativo ou inativo<br/>&nbsp;&nbsp;2.3. Seleção de perfis que podem ser atribuídos ao usuário.<br/><br/>3. O usuário confirma a operação realizada.<br/><br/>4. O sistema atualiza os dados cadastrais do cliente<br/>&nbsp;&nbsp;4.1. No caso de inclusão, o sistema gera automaticamente um código de identificação. |
 | Cenário alternativo |não se aplica |
 | Exceções  |EXC002 - Exclusão não permitida.Não é possível excluir um cliente que esteja associado a um perfil ou sistema |
 |Inclusão  | não se aplica|
@@ -79,3 +79,46 @@
 | Autor e data|  @user 22/02/2022|
 ```
 ```
+
+
+###Método Simplificado
+
+MÓDULO PERFIL
+
+**UC004 - Manter Perfil**
+_Cenário Principal_
+O sistema deve permitir incluir, alterar, visualizar e excluir Perfis de usuários.
+1. Manutenção Perfil  <br/>&nbsp;&nbsp;1.1. Em caso de “Inclusão”, o sistema habilita a edição dos dados.<br/>&nbsp;&nbsp;1.2. Em caso de “Alteração”, o sistema exibe os dados cadastrados e os habilita para edição.<br/>&nbsp;&nbsp;1.3 No caso de "Visualização" o sistema exibe os dados cadastrados desabilitados para edição, porém dando opção de alterações em formato de botão ao final da lista de exibição.<br/>&nbsp;&nbsp; 1.4 No caso de exclusão o sistema solicita a confirmação.<br/>Se confirmado (EXC003)<br/><br/>2. O usuário informa, no caso de “Alteração” ou “Inclusão”.<br/>&nbsp;&nbsp;2.1. nome do perfil.<br/>&nbsp;&nbsp;2.2. situação do perfil(se ativo ou inativo)<br/>&nbsp;&nbsp;2.3. Recursos e Permissões (disponíveis/selecionados)<br/>&nbsp;&nbsp;3. O usuário confirma a operação realizada.<br/><br/>4. O sistema atualiza os dados do perfil<br/>&nbsp;&nbsp;4.1. No caso de inclusão, o sistema gera automaticamente um código de identificação.
+
+_Cenário Alternativo_
+
+_Regra de Negócio_
+No caso de **Exclusão** do registro do perfil, o sistema deve exibir mensagem de confirmação para a ação e se confirmado (EXC003) a mensagem que o registro foi excluído com sucesso.
+Quando a atividade é realizada com sucesso o sistema deverá emitir uma mensagem ao usuário do sistema.
+Quando há falha na execução da atividade o sistema deverá tipificar a falha e apresentar um formato amigável de erro exibido em tela com instruções para o usuário.
+
+_Exceções_ 
+EXC003 - Exclusão de perfil não permitida - Não é possível excluir perfil administrador.
+Autor: @user
+Data: 22/02/2022
+
+---
+
+MÓDULO PERMISSÃO
+
+**UC004 - Manter Permissão**
+_Cenário Principal_
+O sistema deve permitir incluir, alterar, visualizar e excluir Permissão associadas a perfis cadastrados no sistema.
+1. Manutenção de Permissão <br/>&nbsp;&nbsp;1.1. Em caso de “Inclusão”, o sistema habilita a edição dos dados.<br/>&nbsp;&nbsp;1.2. Em caso de “Alteração”, o sistema exibe os dados cadastrados e os habilita para edição.<br/>&nbsp;&nbsp;1.3 No caso de "Visualização" o sistema exibe os dados cadastrados desabilitados para edição, porém dando opção de alterações em formato de botão ao final da lista de exibição.<br/>&nbsp;&nbsp; 1.4 No caso de exclusão o sistema solicita a confirmação.<br/>Se confirmado (EXC003)<br/><br/>2. O usuário informa, no caso de “Alteração” ou “Inclusão”.<br/>&nbsp;&nbsp;2.1. nome e tipo permissão.<br/>&nbsp;&nbsp;2.2. situação do perfil(se ativo ou inativo)<br/>&nbsp;&nbsp;3. O usuário confirma a operação realizada.<br/><br/>4. O sistema atualiza os dados do perfil<br/>&nbsp;&nbsp;4.1. No caso de inclusão, o sistema gera automaticamente um código de identificação.
+
+_Cenário Alternativo_
+
+_Regra de Negócio_
+No caso de Exclusão do registro da permissão, o sistema deve exibir mensagem de confirmação para a ação e se confirmado (EXC004) a mensagem que o tipo de permissão foi excluído com sucesso.
+Quando a atividade é realizada com sucesso o sistema deverá emitir uma mensagem ao usuário do sistema.
+Quando há falha na execução da atividade o sistema deverá tipificar a falha e apresentar um formato amigável de erro exibido em tela com instruções para o usuário.
+_Exceções_ 
+EXC004 - Exclusão de permissão não permitida - Não é possível excluir permissões associadas a perfis.
+Autor: @user
+Data: 22/02/2022
+<br>
