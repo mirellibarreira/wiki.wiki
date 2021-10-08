@@ -1,4 +1,6 @@
 
+##Modelo para escrita de Regra de Negócio
+
 | | |  
 |--|--|
 | ID | RN001 |  
@@ -12,8 +14,7 @@
 | ÚLTIMA ALTERAÇÃO e AUTOR | 06/09/2021 - @<Cledione Mirelli Barreira Santos>|
 
 
-
-##Explicando cada campo
+## Explicando cada campo
 
 |Campo|Descrição|
 |--- |--- |
