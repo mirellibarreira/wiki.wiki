@@ -2,7 +2,7 @@
 
 >O facto de utilizar um template de caso de uso não assegura clareza, esta dependerá sempre de quem elabora o caso de uso.
 
-#### ITENS DE PREENCHIMENTO DE UM CASO DE USO
+#### Preenchimento dos campos do template
 
 | NOME | DESCRIÇÃO |
 |--|--|
